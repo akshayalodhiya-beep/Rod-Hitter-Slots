@@ -1,0 +1,17 @@
+# Create project folder
+mkdir rod-hitter-slots
+cd rod-hitter-slots
+
+# Place all the files we created in this folder
+
+# Initialize Cordova project
+cordova create . com.yourname.rodhitterslots "Rod Hitter Slots"
+
+# Replace the www folder with your game files
+# (Copy your HTML file as www/index.html)
+
+# Add Android platform
+cordova platform add android
+
+# Build the APK
+cordova build android
